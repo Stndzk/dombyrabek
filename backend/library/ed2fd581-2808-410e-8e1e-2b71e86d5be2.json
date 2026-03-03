@@ -1,0 +1,534 @@
+{
+  "id": "ed2fd581-2808-410e-8e1e-2b71e86d5be2",
+  "title": "Smells Like Teen Spirit - Nirvana",
+  "artist": "",
+  "source": "midi",
+  "source_url": "",
+  "instrument": "piano",
+  "mode": "solo",
+  "bpm": 120.0,
+  "transpose": 0,
+  "upper_tuning": 50,
+  "lower_tuning": 55,
+  "created_at": "2026-03-03T19:54:11.536597",
+  "duration_seconds": 12.203375999999999,
+  "note_count": 54,
+  "high_fret_count": 0,
+  "tab_json": {
+    "title": "Smells Like Teen Spirit - Nirvana",
+    "artist": "",
+    "bpm": 120.0,
+    "warnings": [],
+    "upperLabel": "G",
+    "lowerLabel": "D",
+    "lines": [
+      {
+        "upper": "G | 3-----------3---3-----------3---3---3---8-------8---------------6-----------6---6-----------6---6---6---11------11--------------",
+        "lower": "D | --------------------------------------------------------------------------------------------------------------------------------",
+        "startTime": 0.0,
+        "endTime": 4.0
+      },
+      {
+        "upper": "G | ----3-----------3---3-----------3---3---3---8-------8---------------6-----------6---6-----------6---6---6---11------11----------",
+        "lower": "D | --------------------------------------------------------------------------------------------------------------------------------",
+        "startTime": 4.0,
+        "endTime": 8.0
+      },
+      {
+        "upper": "G | ----3-----------3---3-----------3---3---3---8-------8---------------6-----------6---6-----------6---6-------6---11------11------",
+        "lower": "D | --------------------------------------------------------------------------------------------------------------------------------",
+        "startTime": 8.0,
+        "endTime": 12.0
+      },
+      {
+        "upper": "G | ----------------",
+        "lower": "D | ----------------",
+        "startTime": 12.0,
+        "endTime": 12.5
+      }
+    ],
+    "notes": [
+      {
+        "pitch": 53,
+        "onset": 0.0,
+        "offset": 0.38135549999999996,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 0.38135549999999996,
+        "offset": 0.508474,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 0.508474,
+        "offset": 0.6355925,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 0.8898294999999999,
+        "offset": 0.9216091249999999,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 1.016948,
+        "offset": 1.048727625,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 1.1440664999999999,
+        "offset": 1.1758461249999999,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 58,
+        "onset": 1.271185,
+        "offset": 1.5254219999999998,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 8,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 58,
+        "onset": 1.5254219999999998,
+        "offset": 1.7796589999999999,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 8,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 2.033896,
+        "offset": 2.4152515,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 2.4152515,
+        "offset": 2.54237,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 2.54237,
+        "offset": 2.6694885,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 2.9237254999999998,
+        "offset": 2.9555051249999997,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 3.0508439999999997,
+        "offset": 3.082623625,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 3.1779625,
+        "offset": 3.209742125,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 61,
+        "onset": 3.305081,
+        "offset": 3.5593179999999998,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 11,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 61,
+        "onset": 3.5593179999999998,
+        "offset": 3.813555,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 11,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 4.067792,
+        "offset": 4.4491475,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 4.4491475,
+        "offset": 4.5762659999999995,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 4.5762659999999995,
+        "offset": 4.703384499999999,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 4.9576215,
+        "offset": 4.989401125,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 5.08474,
+        "offset": 5.116519625,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 5.2118585,
+        "offset": 5.2436381249999995,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 58,
+        "onset": 5.338977,
+        "offset": 5.593214,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 8,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 58,
+        "onset": 5.593214,
+        "offset": 5.8474509999999995,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 8,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 6.101687999999999,
+        "offset": 6.4830435,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 6.4830435,
+        "offset": 6.610162,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 6.610162,
+        "offset": 6.7372805,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 6.9915175,
+        "offset": 7.023297125,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 7.1186359999999995,
+        "offset": 7.150415625,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 7.245754499999999,
+        "offset": 7.277534125,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 61,
+        "onset": 7.372872999999999,
+        "offset": 7.62711,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 11,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 61,
+        "onset": 7.62711,
+        "offset": 7.881347,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 11,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 8.135584,
+        "offset": 8.5169395,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 8.5169395,
+        "offset": 8.644058,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 8.644058,
+        "offset": 8.7711765,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 9.025413499999999,
+        "offset": 9.057193125,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 9.152531999999999,
+        "offset": 9.184311625,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 53,
+        "onset": 9.279650499999999,
+        "offset": 9.311430125,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 3,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 58,
+        "onset": 9.406768999999999,
+        "offset": 9.661006,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 8,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 58,
+        "onset": 9.661006,
+        "offset": 9.915243,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 8,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 10.16948,
+        "offset": 10.5508355,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 10.5508355,
+        "offset": 10.677954,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 10.677954,
+        "offset": 10.8050725,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 11.0593095,
+        "offset": 11.091089125,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 11.186428,
+        "offset": 11.218207625,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 56,
+        "onset": 11.3135465,
+        "offset": 11.345326125,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 6,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 61,
+        "onset": 11.440665,
+        "offset": 11.694901999999999,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 11,
+        "isOpen": false,
+        "highFretWarning": false
+      },
+      {
+        "pitch": 61,
+        "onset": 11.694901999999999,
+        "offset": 11.949138999999999,
+        "velocity": 50,
+        "string": "upper",
+        "fret": 11,
+        "isOpen": false,
+        "highFretWarning": false
+      }
+    ]
+  },
+  "warnings": []
+}
